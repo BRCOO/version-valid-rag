@@ -1,0 +1,30 @@
+[
+  {
+    "env_id": "pydantic-2.5",
+    "package": "pydantic",
+    "version": "2.5",
+    "python_executable": "C:/path/to/venvs/pydantic-2.5/Scripts/python.exe",
+    "notes": "Create manually with: python -m venv .venvs/pydantic-2.5; pip install pydantic==2.5.*"
+  },
+  {
+    "env_id": "openai-python-1.40",
+    "package": "openai-python",
+    "version": "1.40",
+    "python_executable": "C:/path/to/venvs/openai-1.40/Scripts/python.exe",
+    "notes": "Create manually with: python -m venv .venvs/openai-1.40; pip install openai==1.40.*"
+  },
+  {
+    "env_id": "langchain-0.2",
+    "package": "langchain",
+    "version": "0.2",
+    "python_executable": "C:/path/to/venvs/langchain-0.2/Scripts/python.exe",
+    "notes": "Create manually with langchain, langchain-openai, and langchain-community versions under test."
+  },
+  {
+    "env_id": "fastapi-0.115",
+    "package": "fastapi",
+    "version": "0.115",
+    "python_executable": "C:/path/to/venvs/fastapi-0.115/Scripts/python.exe",
+    "notes": "Create manually with: python -m venv .venvs/fastapi-0.115; pip install fastapi==0.115.* pydantic==2.5.* httpx<0.28 python-multipart"
+  }
+]
